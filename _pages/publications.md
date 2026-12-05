@@ -63,3 +63,8 @@ Qaddour A, **Yan L**, & Spiegel P (2024). *The Humanitarian-Development-Peace Ne
 
 Inter-Agency Standing Committee (2022). *Guidance Note: Addressing Suicide in Humanitarian Settings.* Geneva: IASC. [Co-authored Section 2.2.]<br>
 [Read](https://www.who.int/publications/m/item/addressing-suicide-in-humanitarian-settings--iasc-guidance){: .btn .btn--primary .btn--small}
+
+## Dissertation
+
+**Yan L** (2025). *Social determinants of mental health among displaced Syrians in Jordan*. PhD dissertation, Johns Hopkins University.<br>
+[Read](https://jscholarship.library.jhu.edu/server/api/core/bitstreams/f2b0e2d3-343c-4f49-a832-063cca12728a/content){: .btn .btn--primary .btn--small}
